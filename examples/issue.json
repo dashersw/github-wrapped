@@ -1,0 +1,29 @@
+{
+  "handle": "@studio",
+  "products": [
+    {
+      "name": "Swish",
+      "source": "user-confirmed"
+    },
+    {
+      "name": "Solo",
+      "source": "user-confirmed"
+    },
+    {
+      "name": "Birdcall",
+      "source": "user-confirmed"
+    },
+    {
+      "name": "Afterglow",
+      "source": "user-confirmed"
+    },
+    {
+      "name": "Airmail",
+      "source": "user-confirmed"
+    },
+    {
+      "name": "Night Line",
+      "source": "user-confirmed"
+    }
+  ]
+}

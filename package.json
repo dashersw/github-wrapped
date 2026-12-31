@@ -1,0 +1,63 @@
+{
+  "name": "github-wrapped",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "discover": "tsx src/discover.ts",
+    "contact": "tsx src/contact.ts",
+    "catalogue": "tsx src/catalogue.ts",
+    "capture": "tsx src/capture.ts",
+    "accents": "tsx src/accents.ts",
+    "storefront": "tsx src/storefront.ts",
+    "wrapped": "tsx src/cli.ts --series --config local.json --director director.ts",
+    "storyboard": "npm run wrapped -- --demo --storyboard",
+    "proof": "npm run wrapped -- --demo --cards-only --require-music",
+    "demo": "tsx src/cli.ts --demo --series --config examples/issue.json --director examples/issue.ts",
+    "demo:art": "tsx src/cli.ts --demo --director examples/director.ts",
+    "study": "tsx src/study.ts",
+    "demo:template": "tsx src/cli.ts --demo --config examples/demo.json --artwork examples/artwork.ts",
+    "gallery": "tsx src/gallery.ts",
+    "combine": "tsx src/combine.ts",
+    "test": "tsx --test test/*.test.ts",
+    "lint": "eslint src test examples/*.ts eslint.config.mjs --max-warnings 0",
+    "lint:fix": "npm run lint -- --fix",
+    "format": "npm run lint:fix && prettier --write src test eslint.config.mjs .prettierrc.json package.json tsconfig.json examples/demo.json examples/issue.json examples/*.ts",
+    "format:check": "npm run lint && prettier --check src test eslint.config.mjs .prettierrc.json package.json tsconfig.json examples/demo.json examples/issue.json examples/*.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run format:check && npm test"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "fflate": "^0.8.4",
+    "luxon": "^3.7.2",
+    "parse5": "8.1.1",
+    "playwright-core": "1.66.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@expo-google-fonts/anton": "0.4.2",
+    "@expo-google-fonts/barlow-condensed": "0.4.1",
+    "@expo-google-fonts/dm-serif-display": "0.4.2",
+    "@expo-google-fonts/inter-tight": "0.4.2",
+    "@expo-google-fonts/racing-sans-one": "0.4.1",
+    "@expo-google-fonts/shrikhand": "0.4.1",
+    "@expo-google-fonts/space-grotesk": "0.4.1",
+    "@expo-google-fonts/space-mono": "0.4.2",
+    "@expo-google-fonts/unbounded": "0.4.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.12.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.13.0",
+    "prettier": "^3.9.9",
+    "tsx": "^4.23.18",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.79.0"
+  }
+}

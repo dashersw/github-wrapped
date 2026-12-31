@@ -1,0 +1,54 @@
+{
+  "handle": "@example",
+  "theme": [
+    "saffron",
+    "plum",
+    "canopy",
+    "sorbet",
+    "carbon",
+    "roast",
+    "mint",
+    "cabaret",
+    "linen",
+    "jungle",
+    "poppy",
+    "graphite",
+    "orchid"
+  ],
+  "reels": [
+    {
+      "cards": [
+        {
+          "title": "Paper Radio",
+          "line1": "I built a tiny FM radio",
+          "line2": "One dial. No menus.",
+          "art": "radio"
+        },
+        {
+          "title": "Night Drive",
+          "line1": "I made a rhythm game",
+          "line2": "The bass sets the speed.",
+          "art": "nightDrive"
+        },
+        {
+          "title": "Drift",
+          "line1": "I drew sound in motion",
+          "line2": "A visualizer for live sets.",
+          "art": "contours"
+        },
+        {
+          "title": "Side B",
+          "line1": "I digitized my tapes",
+          "line2": "A pocket archive for old mixes.",
+          "motion": "cassette"
+        },
+        {
+          "title": "Overtone",
+          "line1": "I built a live scope",
+          "line2": "Two signals. One screen.",
+          "motion": "scope"
+        }
+      ]
+    }
+  ]
+}
